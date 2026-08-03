@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="AutomationSuite of AWC project" thread-count = "2" parallel = "tests" verbose="5">
+
+<listeners>
+    <listener class-name="com.qa.awc.listeners.ExtentReportListener"/>
+</listeners>
+
+    <test name="AWC LoginPage Test">
+        <classes>
+            <class name="com.qa.awc.test.W3LoginPageTest"/>           
+        </classes>
+    </test>
+    
+    <test name="AWC SignUpPage Test">
+        <classes>
+            <class name="com.qa.awc.test.W3SignUpPageTest"/>
+            
+        </classes>
+    </test>
+
+</suite>

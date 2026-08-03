@@ -1,0 +1,23 @@
+# Maven
+target/
+
+# TestNG Reports
+test-output/
+
+# Playwright Report
+playwright-report/
+
+# Screenshots
+screenshots/
+
+# Eclipse
+.settings/
+.project
+.classpath
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
